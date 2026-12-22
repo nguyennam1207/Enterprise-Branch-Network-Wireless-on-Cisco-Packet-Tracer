@@ -10,8 +10,7 @@ Hệ thống mô phỏng một mạng doanh nghiệp hoàn chỉnh gồm 4 phân
 - **Chi nhánh (Branch):** `R-Branch` và `PC-Branch` kết nối về trụ sở qua đường truyền `Serial DCE` sử dụng `Static Routing`.
 - **Hệ thống Wireless tập trung:** `WLC-3504` quản lý `LAP-PT` thông qua giao thức `CAPWAP`, phát đồng thời 2 SSID riêng biệt cho nhân viên và khách.
 
-(Lab.png)
-
+![Topology Diagram](./Lab.png)
 ---
 
 ## 2. Quy hoạch IP & VLAN
