@@ -48,7 +48,8 @@ Hệ thống mô phỏng một mạng doanh nghiệp hoàn chỉnh gồm 4 phân
 
 ## 4. Kết quả kiểm thử
 
-- [x] `PC-NV`, `Laptop-PT` (`Corp-WiFi`) nhận IP `192.168.10.x` và truy cập Internet thành công.
-- [x] `Smartphone-PT` (`Guest-WiFi`) nhận IP `192.168.20.x`, vào được Internet nhưng bị chặn ping tới `192.168.10.0/24` và `192.168.99.0/24`.
-- [x] `R-Edge` ping thông tới `WLC-3504` (`192.168.99.2`), `LAP-PT` (`192.168.99.11`) và `PC-Branch` (`192.168.50.x`).
-- [x] Truy cập thành công giao diện quản trị web của `WLC-3504` tại `https://192.168.99.2`.
+## 4. Kết quả kiểm thử
+- ✅ `PC-NV`, `Laptop-PT` (`Corp-WiFi`) nhận IP `192.168.10.x` và truy cập Internet thành công.
+- ✅ `Smartphone-PT` (`Guest-WiFi`) nhận IP `192.168.20.x`, vào được Internet nhưng bị chặn ping tới `192.168.10.0/24` và `192.168.99.0/24`.
+- ✅ `R-Edge` ping thông tới `WLC-3504` (`192.168.99.2`), `LAP-PT` (`192.168.99.11`) và `PC-Branch` (`192.168.50.x`).
+- ✅ Truy cập thành công giao diện quản trị web của `WLC-3504` tại `https://192.168.99.2`.
